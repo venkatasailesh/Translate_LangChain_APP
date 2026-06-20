@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Colab/Jupyter
+.ipynb_checkpoints
+
+# OS
+.DS_Store

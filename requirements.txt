@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langserve[all]
+fastapi
+uvicorn
+python-dotenv
+nest-asyncio
