@@ -1,7 +1,13 @@
 langchain
 langchain-openai
-langserve[all]
-fastapi
-uvicorn
+langchain_community
+langchain_core
+langserve
+# fastapi
+# uvicorn
 python-dotenv
-nest-asyncio
+# nest-asyncio
+langgraph
+arxiv
+wikipedia
+IPython
