@@ -11,3 +11,4 @@ langgraph
 arxiv
 wikipedia
 IPython
+langchain-groq
